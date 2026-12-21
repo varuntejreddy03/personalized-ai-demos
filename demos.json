@@ -8,9 +8,9 @@
    "Non-rider programme",
    "2027 departures"
   ],
-  "headline": "Instant answers for Custom Getaways riders \u2014 and non-riders",
+  "headline": "Instant answers for Custom Getaways riders — and non-riders",
   "intro": "Your cycling trips, including Tour de France with a programme for non-riders, sell out. This demo shows an agent answering the first enquiry the minute it arrives.",
-  "issue": "Your enquiry form promises a reply within 1 business day and there is no WhatsApp or chat \u2014 for 2027 tours that sell out, a day of silence can lose the booking or the waitlist spot.",
+  "issue": "Your enquiry form promises a reply within 1 business day and there is no WhatsApp or chat — for 2027 tours that sell out, a day of silence can lose the booking or the waitlist spot.",
   "fix": "An AI agent replies instantly, asks rider vs non-rider, dates and group size, captures waitlist demand for sold-out departures, and hands your team a qualified summary.",
   "chat": [
    [
@@ -27,7 +27,7 @@
    ],
    [
     "Agent",
-    "Perfect \u2014 2 riders + 1 non-rider, early July. I've passed this to the team with your details; if that departure is full, shall I add you to the waitlist first?"
+    "Perfect — 2 riders + 1 non-rider, early July. I've passed this to the team with your details; if that departure is full, shall I add you to the waitlist first?"
    ]
   ],
   "report": [
@@ -48,7 +48,7 @@
   ],
   "headline": "Repeat tour questions answered, hot leads handed to your team",
   "intro": "Your off-the-beaten-path Southwest tours from Phoenix/Scottsdale draw serious volume. This demo shows an agent handling the repeat questions at that scale.",
-  "issue": "With thousands of reviews and high enquiry volume, chat and form questions repeat all day \u2014 pickup points, group size, private vs small-group \u2014 and there is no WhatsApp route.",
+  "issue": "With thousands of reviews and high enquiry volume, chat and form questions repeat all day — pickup points, group size, private vs small-group — and there is no WhatsApp route.",
   "fix": "The agent answers repeat Southwest tour questions instantly, qualifies date, group and pickup, and only escalates ready-to-book guests to your team.",
   "chat": [
    [
@@ -65,7 +65,7 @@
    ],
    [
     "Agent",
-    "Got it \u2014 private tour, 4 adults, next Saturday, Scottsdale pickup. I've sent your details to the team to confirm the route and price."
+    "Got it — private tour, 4 adults, next Saturday, Scottsdale pickup. I've sent your details to the team to confirm the route and price."
    ]
   ],
   "report": [
@@ -85,13 +85,13 @@
    "Max 3 tours/day"
   ],
   "headline": "Routine guest messages handled, Emily approves what matters",
-  "intro": "Your private Yellowstone and Grand Teton wildlife tours from Jackson are personal \u2014 this demo keeps that feel while removing routine message load.",
+  "intro": "Your private Yellowstone and Grand Teton wildlife tours from Jackson are personal — this demo keeps that feel while removing routine message load.",
   "issue": "Emily handles guest communications personally and there is no chat, so routine questions about pickup, timing and what to bring compete with running a maximum of 3 private tours a day.",
   "fix": "The agent answers routine guest questions in your voice, collects date/group/pickup, and drafts the summary for Emily or Aaron to approve.",
   "chat": [
    [
     "Customer",
-    "We're in Jackson next month \u2014 private Grand Teton wildlife tour for 2, what time do you start?"
+    "We're in Jackson next month — private Grand Teton wildlife tour for 2, what time do you start?"
    ],
    [
     "Agent",
@@ -103,7 +103,7 @@
    ],
    [
     "Agent",
-    "Lovely \u2014 2 guests, 12th, early start, town-square pickup. I've passed it to Emily to confirm availability."
+    "Lovely — 2 guests, 12th, early start, town-square pickup. I've passed it to Emily to confirm availability."
    ]
   ],
   "report": [
@@ -130,7 +130,7 @@
   "chat": [
    [
     "Customer",
-    "Interested in the Murray River Dark Sky tour \u2014 do I need my own tripod?"
+    "Interested in the Murray River Dark Sky tour — do I need my own tripod?"
    ],
    [
     "Agent",
@@ -142,7 +142,7 @@
    ],
    [
     "Agent",
-    "Perfect \u2014 2 guests, one beginner, Dark Sky Reserve. I've noted your gear question for the team and sent your enquiry through."
+    "Perfect — 2 guests, one beginner, Dark Sky Reserve. I've noted your gear question for the team and sent your enquiry through."
    ]
   ],
   "report": [
@@ -181,7 +181,7 @@
    ],
    [
     "Agent",
-    "Thanks \u2014 private Hunter Valley, 6 guests, Circular Quay pickup. Your quote request is with the team now, no need to wait a business day to hear back."
+    "Thanks — private Hunter Valley, 6 guests, Circular Quay pickup. Your quote request is with the team now, no need to wait a business day to hear back."
    ]
   ],
   "report": [
@@ -203,7 +203,7 @@
   ],
   "headline": "Faster fixed quotes from your Perth chauffeur form",
   "intro": "Your family-run Perth chauffeur service has run since 2014. This demo turns a quote form into a conversation that collects everything needed for one fixed quote.",
-  "issue": "Quotes start with a form only, even though you promise a same-day fixed quote \u2014 every missing detail (vehicle, hours, pickup points) means another manual round-trip.",
+  "issue": "Quotes start with a form only, even though you promise a same-day fixed quote — every missing detail (vehicle, hours, pickup points) means another manual round-trip.",
   "fix": "The agent collects date, vehicle preference, pickup/drop-off and hours, then drafts the fixed-quote brief for your family team to approve and send.",
   "chat": [
    [
@@ -220,7 +220,7 @@
    ],
    [
     "Agent",
-    "Got it \u2014 stretch limo, 8 passengers, Fremantle to city, 3 hours. I've sent the full brief to the team for your fixed quote today."
+    "Got it — stretch limo, 8 passengers, Fremantle to city, 3 hours. I've sent the full brief to the team for your fixed quote today."
    ]
   ],
   "report": [
@@ -241,7 +241,7 @@
   ],
   "headline": "Umrah package questions answered after hours",
   "intro": "Your customised Umrah packages and halal tours from Golden Landmark are high-value, question-heavy bookings. This demo answers those questions at 10pm, not just office hours.",
-  "issue": "Umrah packages from S$4,999 generate detailed questions on departures, hotels, visa and group size over WhatsApp \u2014 enquiries that arrive after hours wait for staff.",
+  "issue": "Umrah packages from S$4,999 generate detailed questions on departures, hotels, visa and group size over WhatsApp — enquiries that arrive after hours wait for staff.",
   "fix": "The agent answers package, departure and visa-process questions 24/7, captures group size and preferred dates, and hands a qualified summary to your team.",
   "chat": [
    [
@@ -258,7 +258,7 @@
    ],
    [
     "Agent",
-    "Noted \u2014 4 travellers, group departure, walking-distance hotel. I've passed this to our team to confirm dates and pricing for you."
+    "Noted — 4 travellers, group departure, walking-distance hotel. I've passed this to our team to confirm dates and pricing for you."
    ]
   ],
   "report": [
@@ -279,7 +279,7 @@
   ],
   "headline": "A private intake that qualifies luxury and MICE briefs faster",
   "intro": "Your licensed Singapore agency covers luxury, corporate and MICE travel across Asia. This demo shows a discreet first conversation that qualifies the brief before a consultant picks it up.",
-  "issue": "Enquiries arrive through a contact/request form only, so luxury and MICE briefs \u2014 dates, headcount, budget band, destinations \u2014 need manual back-and-forth before anyone can respond well.",
+  "issue": "Enquiries arrive through a contact/request form only, so luxury and MICE briefs — dates, headcount, budget band, destinations — need manual back-and-forth before anyone can respond well.",
   "fix": "A private AI concierge intake asks the qualifying questions politely, summarises the brief, and routes it to the right consultant with everything attached.",
   "chat": [
    [
@@ -296,7 +296,7 @@
    ],
    [
     "Agent",
-    "Thank you \u2014 80 delegates, March, hotels + venue + VIP transfers. Your brief is with our MICE team; a consultant will reply with next steps."
+    "Thank you — 80 delegates, March, hotels + venue + VIP transfers. Your brief is with our MICE team; a consultant will reply with next steps."
    ]
   ],
   "report": [
@@ -317,7 +317,7 @@
   ],
   "headline": "Instant bus quotes instead of a 30-minute wait",
   "intro": "Your tour and sightseeing bus rental serves companies, schools and event organisers across Singapore. This demo quotes in the chat, not half an hour later.",
-  "issue": "A WhatsApp quote takes about 30 minutes because route, date, passengers and hours are collected manually \u2014 for S$85\u2013320 bookings, that manual step eats the margin.",
+  "issue": "A WhatsApp quote takes about 30 minutes because route, date, passengers and hours are collected manually — for S$85–320 bookings, that manual step eats the margin.",
   "fix": "The agent collects route, date, passengers and hours, gives an instant quote indication, and lets your team confirm with one tap.",
   "chat": [
    [
@@ -334,7 +334,7 @@
    ],
    [
     "Agent",
-    "Thanks \u2014 40 passengers, school to Zoo return, 8:30am\u20131pm. I've sent your quote request with all details; our team will confirm the bus and final price shortly."
+    "Thanks — 40 passengers, school to Zoo return, 8:30am–1pm. I've sent your quote request with all details; our team will confirm the bus and final price shortly."
    ]
   ],
   "report": [
@@ -354,13 +354,13 @@
    "Corporate team-building"
   ],
   "headline": "Corporate group enquiries captured while interest is hot",
-  "intro": "Your Singapore tours \u2014 from Disappearing Trades in Chinatown to the Chinatown Murders escape-room game \u2014 also serve corporate and school groups. This demo handles that intake.",
+  "intro": "Your Singapore tours — from Disappearing Trades in Chinatown to the Chinatown Murders escape-room game — also serve corporate and school groups. This demo handles that intake.",
   "issue": "WhatsApp is mainly a guide contact, so corporate and school team-building enquiries (group size, date, budget) have no fast intake route.",
   "fix": "The agent captures group size, date, occasion and budget for corporate/school enquiries, suggests the right tour, and hands sales a ready brief.",
   "chat": [
    [
     "Customer",
-    "Team-building for 30 staff \u2014 is Chinatown Murders suitable?"
+    "Team-building for 30 staff — is Chinatown Murders suitable?"
    ],
    [
     "Agent",
@@ -372,7 +372,7 @@
    ],
    [
     "Agent",
-    "Perfect \u2014 30 staff, Friday afternoon. I've sent your enquiry to our team to confirm availability and group pricing."
+    "Perfect — 30 staff, Friday afternoon. I've sent your enquiry to our team to confirm availability and group pricing."
    ]
   ],
   "report": [
@@ -399,7 +399,7 @@
   "chat": [
    [
     "Customer",
-    "Booked a car from DXB tomorrow \u2014 flight lands 9:40pm, where does the driver wait?"
+    "Booked a car from DXB tomorrow — flight lands 9:40pm, where does the driver wait?"
    ],
    [
     "Agent",
@@ -411,7 +411,7 @@
    ],
    [
     "Agent",
-    "Confirmed in our system \u2014 EK512, T3 arrivals, name board, Business Bay drop-off. Dispatch has your details; we'll message if anything changes."
+    "Confirmed in our system — EK512, T3 arrivals, name board, Business Bay drop-off. Dispatch has your details; we'll message if anything changes."
    ]
   ],
   "report": [
@@ -433,7 +433,7 @@
   ],
   "headline": "Safari FAQ volume handled, staff only close bookings",
   "intro": "Your International City operation runs Lahbab safaris, dune buggies and quad bikes with hotel pickup. This demo absorbs the repeat questions that come with high volume.",
-  "issue": "Instant WhatsApp booking at low entry prices means high message volume \u2014 pickup times, hotel areas, child prices, buggy add-ons \u2014 answered manually all day.",
+  "issue": "Instant WhatsApp booking at low entry prices means high message volume — pickup times, hotel areas, child prices, buggy add-ons — answered manually all day.",
   "fix": "The agent answers volume FAQs instantly, captures date, guests, hotel and add-ons, and passes only ready-to-confirm bookings to staff.",
   "chat": [
    [
@@ -450,7 +450,7 @@
    ],
    [
     "Agent",
-    "Got it \u2014 evening safari, 2 guests, Deira pickup. I've sent your booking details to the team to confirm pickup time."
+    "Got it — evening safari, 2 guests, Deira pickup. I've sent your booking details to the team to confirm pickup time."
    ]
   ],
   "report": [
@@ -471,7 +471,7 @@
   ],
   "headline": "Overnight quote requests answered while you sleep",
   "intro": "Your private California airport transfers have run since 1993, with a fleet from sedans to a 55-seat coach. This demo answers the 2am quote request.",
-  "issue": "Bookings rely on call/text 24/7 with no WhatsApp or chat, so overnight quote requests for private transfers wait \u2014 or go to whoever replies first.",
+  "issue": "Bookings rely on call/text 24/7 with no WhatsApp or chat, so overnight quote requests for private transfers wait — or go to whoever replies first.",
   "fix": "An AI text agent quotes and captures flight, airport, passengers and vehicle size overnight, ready for your team to confirm in the morning.",
   "chat": [
    [
@@ -480,7 +480,7 @@
    ],
    [
     "Agent",
-    "Hi from Happy Shuttle! Private, non-shared \u2014 got it. How many large bags, and do you need child seats?"
+    "Hi from Happy Shuttle! Private, non-shared — got it. How many large bags, and do you need child seats?"
    ],
    [
     "Customer",
@@ -488,7 +488,7 @@
    ],
    [
     "Agent",
-    "Perfect \u2014 LAX to Pasadena, 5 passengers, 5 bags, Friday 11pm arrival. Your quote request is in; we'll confirm vehicle and price."
+    "Perfect — LAX to Pasadena, 5 passengers, 5 bags, Friday 11pm arrival. Your quote request is in; we'll confirm vehicle and price."
    ]
   ],
   "report": [
@@ -509,12 +509,12 @@
   ],
   "headline": "Capturing demand for full 2027 tours instead of losing it",
   "intro": "Your natural-history and birding tours, founded in 1998 with roots in Portal, Arizona, fill up. This demo turns 'FULL' into a waitlist.",
-  "issue": "Several 2027 tours are already FULL and enquiries are registration-only with no chat, so overflow demand \u2014 and questions about similar departures \u2014 has nowhere to go.",
+  "issue": "Several 2027 tours are already FULL and enquiries are registration-only with no chat, so overflow demand — and questions about similar departures — has nowhere to go.",
   "fix": "The agent answers tour questions, offers the waitlist for full departures, suggests open alternatives, and captures contact details for cancellations.",
   "chat": [
    [
     "Customer",
-    "I saw the 2027 tour I wanted is full \u2014 any chance of a spot?"
+    "I saw the 2027 tour I wanted is full — any chance of a spot?"
    ],
    [
     "Agent",
@@ -526,7 +526,7 @@
    ],
    [
     "Agent",
-    "Done \u2014 waitlisted for 2, and I've flagged open alternatives for Peg's team to send you."
+    "Done — waitlisted for 2, and I've flagged open alternatives for Peg's team to send you."
    ]
   ],
   "report": [
@@ -552,7 +552,7 @@
   "chat": [
    [
     "Customer",
-    "Organising a ski council group of 40 \u2014 how does group registration work?"
+    "Organising a ski council group of 40 — how does group registration work?"
    ],
    [
     "Agent",
@@ -564,7 +564,7 @@
    ],
    [
     "Agent",
-    "Thanks \u2014 40 guests, Colorado, late January. I've passed your group brief to our team to prepare options."
+    "Thanks — 40 guests, Colorado, late January. I've passed your group brief to our team to prepare options."
    ]
   ],
   "report": [
@@ -585,7 +585,7 @@
   ],
   "headline": "Pickup-point questions answered before they become complaints",
   "intro": "Your original Hollywood movie stars homes tour and LA hop-on hop-off routes have run since 1935. This demo answers the questions guests ask most.",
-  "issue": "With a large fleet and app booking but no chat seen, pickup-point and timing questions \u2014 a top driver of mixed reviews \u2014 have no instant answer route.",
+  "issue": "With a large fleet and app booking but no chat seen, pickup-point and timing questions — a top driver of mixed reviews — have no instant answer route.",
   "fix": "The agent answers pickup point, timing and route questions instantly, helps guests find the right departure, and escalates only real issues to staff.",
   "chat": [
    [
@@ -602,7 +602,7 @@
    ],
    [
     "Agent",
-    "Perfect \u2014 I've noted your 11am tour for 3 near Hollywood & Highland and sent the boarding guidance request to our team to confirm."
+    "Perfect — I've noted your 11am tour for 3 near Hollywood & Highland and sent the boarding guidance request to our team to confirm."
    ]
   ],
   "report": [
@@ -624,12 +624,12 @@
   ],
   "headline": "Private Queenstown journeys qualified before the first call",
   "intro": "Your private Queenstown, Milford Sound, winery and heli journeys include insider-only access. This demo qualifies guests who currently have to email to learn more.",
-  "issue": "Contact is phone and email only with no WhatsApp or chat visible, and some exclusive experiences keep full details off the website \u2014 so high-value guests must wait for a reply to start planning.",
+  "issue": "Contact is phone and email only with no WhatsApp or chat visible, and some exclusive experiences keep full details off the website — so high-value guests must wait for a reply to start planning.",
   "fix": "The agent qualifies heli vs wine vs Milford, dates, group size and budget band, then hands your team a ready brief for a personal reply.",
   "chat": [
    [
     "Customer",
-    "We're in Queenstown for 3 days \u2014 private Milford Sound plus a winery day for 4?"
+    "We're in Queenstown for 3 days — private Milford Sound plus a winery day for 4?"
    ],
    [
     "Agent",
@@ -641,7 +641,7 @@
    ],
    [
     "Agent",
-    "Lovely \u2014 4 guests, mid-February, Milford + winery, heli option noted. Our team will reply with a tailored plan."
+    "Lovely — 4 guests, mid-February, Milford + winery, heli option noted. Our team will reply with a tailored plan."
    ]
   ],
   "report": [
@@ -662,12 +662,12 @@
   ],
   "headline": "After-hours answers for 24/7 Queenstown transfers",
   "intro": "Your premium private airport transfers, ski-field transport and bespoke South Island tours run around the clock. This demo replies when the office promise pauses.",
-  "issue": "You promise answers within 30 minutes during local operating hours while selling 24/7 pre-booked transfers \u2014 detailed quotes and group itineraries still wait for manual WhatsApp or email replies.",
+  "issue": "You promise answers within 30 minutes during local operating hours while selling 24/7 pre-booked transfers — detailed quotes and group itineraries still wait for manual WhatsApp or email replies.",
   "fix": "An after-hours agent captures flight, pickup, passengers, luggage and cruise timing for airport, Milford and ski enquiries, with dispatch handover.",
   "chat": [
    [
     "Customer",
-    "Landing Queenstown 9pm Friday, 3 of us with ski bags \u2014 private transfer to town?"
+    "Landing Queenstown 9pm Friday, 3 of us with ski bags — private transfer to town?"
    ],
    [
     "Agent",
@@ -679,7 +679,7 @@
    ],
    [
     "Agent",
-    "Got it \u2014 3 passengers, ski bags, Friday 9pm arrival, central Queenstown. Dispatch has your details to confirm."
+    "Got it — 3 passengers, ski bags, Friday 9pm arrival, central Queenstown. Dispatch has your details to confirm."
    ]
   ],
   "report": [
@@ -699,7 +699,7 @@
    "Hotel / cruise pickup"
   ],
   "headline": "Your private-tour price table, quoted instantly in chat",
-  "intro": "Your 4\u20138 hour private customised tours cover Chinatown, Little India, Kampong Glam, the Civic District and Tiong Bahru. This demo turns your price table into an instant quote.",
+  "intro": "Your 4–8 hour private customised tours cover Chinatown, Little India, Kampong Glam, the Civic District and Tiong Bahru. This demo turns your price table into an instant quote.",
   "issue": "Pricing is a complex table by hours and group size, plus extras and an early/late surcharge, but guests are pushed to a booking form or phone with no instant WhatsApp quote.",
   "fix": "The agent asks date, group size, interests, pickup and start time, calculates the table price with extras, and sends a ready-to-book summary.",
   "chat": [
@@ -717,7 +717,7 @@
    ],
    [
     "Agent",
-    "Perfect \u2014 5 guests, 6 hours, cruise pickup, hawker lunch. I've sent your details for a confirmed quote and guide assignment."
+    "Perfect — 5 guests, 6 hours, cruise pickup, hawker lunch. I've sent your details for a confirmed quote and guide assignment."
    ]
   ],
   "report": [
@@ -737,13 +737,13 @@
    "Mauna Kea sunset & stargazing"
   ],
   "headline": "Private charter quotes without the two-business-day wait",
-  "intro": "Your private Big Island charters run in 4x4 vans for up to 14 \u2014 volcano, waterfalls, Kona coffee and Mauna Kea sunset stargazing. This demo starts the quote instantly.",
+  "intro": "Your private Big Island charters run in 4x4 vans for up to 14 — volcano, waterfalls, Kona coffee and Mauna Kea sunset stargazing. This demo starts the quote instantly.",
   "issue": "Private-charter enquiries are form-only with a reply promised within two business days, and itinerary and quote are manual after that.",
   "fix": "The agent qualifies date, group, hotel, half vs full day and route, shares the starting range, and sends reservations a ready-to-quote summary.",
   "chat": [
    [
     "Customer",
-    "Private charter for 8 \u2014 volcano and waterfalls in one day, staying in Kona."
+    "Private charter for 8 — volcano and waterfalls in one day, staying in Kona."
    ],
    [
     "Agent",
@@ -755,7 +755,7 @@
    ],
    [
     "Agent",
-    "Great \u2014 8 guests, full day, volcano + waterfalls, Kona pickup. Reservations will confirm availability and your exact quote."
+    "Great — 8 guests, full day, volcano + waterfalls, Kona pickup. Reservations will confirm availability and your exact quote."
    ]
   ],
   "report": [
@@ -764,5 +764,805 @@
    "No two-day silence",
    "Daily report: charter enquiries"
   ]
+ },
+ {
+  "company": "Exclusive Driver",
+  "city": "Christchurch and Queenstown",
+  "country": "New Zealand",
+  "services": [
+   "Private day tours from Christchurch and Queenstown",
+   "Multi-day South Island tours (Aoraki Mount Cook, Lake Tekapo, West Coa",
+   "Private chauffeur transfers connecting Christchurch, Queenstown, Lake ",
+   "Signature 13-day South Island journey"
+  ],
+  "headline": "Instant first replies for Exclusive Driver enquiries",
+  "intro": "This demo was built only for Exclusive Driver in Christchurch and Queenstown. It shows an AI agent answering a real-style enquiry about private day tours from christchurch and queenstown in seconds, then handing your team a clean summary.",
+  "issue": "Every tour is privately quoted and the site says Rebecca will send a tailored quote within 3-4 hours only between 6:00am and 8:00pm NZ time, so enquiries outside those hours wait for a manual quote.",
+  "fix": "The agent replies instantly, asks date, group size, pickup/route and budget band for private day tours from christchurch and queenstown, and sends your team a qualified summary ready to quote or confirm.",
+  "chat": [
+   [
+    "Customer",
+    "Hi, we're interested in private day tours from christchurch and queenstown — can you help with dates and price?"
+   ],
+   [
+    "Agent",
+    "Welcome to Exclusive Driver! Happy to help. What date are you thinking, and how many guests?"
+   ],
+   [
+    "Customer",
+    "Next month, 4 of us. Pickup from our hotel if possible."
+   ],
+   [
+    "Agent",
+    "Perfect — 4 guests, hotel pickup noted. I've passed your details to the Exclusive Driver team to confirm availability and your exact quote."
+   ]
+  ],
+  "report": [
+   "Qualified lead for Exclusive Driver: date, group size and pickup captured",
+   "Interest: Private day tours from Christchurch and Queenstown",
+   "After-hours enquiry answered instantly",
+   "Daily report: enquiries, quotes requested, unanswered questions"
+  ],
+  "slug": "exclusive-driver"
+ },
+ {
+  "company": "Pineapple Black",
+  "city": "Tamborine Mountain / Gold Coast, Queensland",
+  "country": "Australia",
+  "services": [
+   "Private Mountain Retreat, Tamborine Mountain (from $1,800 per group)",
+   "Private Winery Degustation, Gold Coast Hinterland (from $1,200 per gro",
+   "Byron Bay Coastal Retreat (from $2,200 per group)",
+   "Sunshine Coast Hinterland and Brisbane Valley private experiences"
+  ],
+  "headline": "After-hours enquiries answered for Pineapple Black",
+  "intro": "Prepared for Pineapple Black (Tamborine Mountain / Gold Coast, Queensland, Australia) — not a generic demo. See how an agent qualifies a guest asking about private mountain retreat, tamborine mountain (from $1,800 per group) before your team replies personally.",
+  "issue": "Premium enquiry-only booking via a long private enquiry form (experience, region, date, guests, vision) with the site promising a concierge response within 4 hours; no WhatsApp or live chat is shown on the page.",
+  "fix": "An AI agent answers 24/7, qualifies the enquiry (date, guests, route, occasion), explains next steps, and hands Pineapple Black a ready brief instead of a raw form or inbox thread.",
+  "chat": [
+   [
+    "Customer",
+    "Hello, do you have availability for private mountain retreat, tamborine mountain (from $1,800 per group) this weekend?"
+   ],
+   [
+    "Agent",
+    "Hi from Pineapple Black! I can check that for you. How many guests, and where should we pick you up?"
+   ],
+   [
+    "Customer",
+    "2 guests, staying in the city centre."
+   ],
+   [
+    "Agent",
+    "Got it — 2 guests, city-centre pickup. Your enquiry is with our team now; we'll confirm shortly, no need to wait for office hours."
+   ]
+  ],
+  "report": [
+   "Qualified lead for Pineapple Black: date, group size and pickup captured",
+   "Interest: Private Mountain Retreat, Tamborine Mountain (from $1,800 per group)",
+   "After-hours enquiry answered instantly",
+   "Daily report: enquiries, quotes requested, unanswered questions"
+  ],
+  "slug": "pineapple-black"
+ },
+ {
+  "company": "ChauffeurNZ",
+  "city": "Christchurch",
+  "country": "New Zealand",
+  "services": [
+   "Private Mercedes-Benz chauffeur tours anywhere on the South Island",
+   "Christchurch Airport private transfers",
+   "Bespoke day tours and one-way private transfers",
+   "VIP/corporate and wedding chauffeur hire in Christchurch"
+  ],
+  "headline": "Qualified ChauffeurNZ leads, handed to your team",
+  "intro": "A private demo for ChauffeurNZ: the agent handles the first conversation on private mercedes-benz chauffeur tours anywhere on the south island, collects the details you need, and escalates only ready-to-book guests.",
+  "issue": "No published prices: all pricing is bespoke and visitors must complete the contact form with journey details to receive a personalised quote; listed hours are 06:00-21:00.",
+  "fix": "The agent collects everything needed for an accurate quote in one short chat, follows up politely if the guest goes quiet, and reports every lead to your team daily.",
+  "chat": [
+   [
+    "Customer",
+    "We're planning a trip and want a quote for private mercedes-benz chauffeur tours anywhere on the south island for a group."
+   ],
+   [
+    "Agent",
+    "Welcome to ChauffeurNZ. I can prepare that quote brief — what date, group size, and anything special you'd like included?"
+   ],
+   [
+    "Customer",
+    "About 10 people, next month, flexible on the exact day."
+   ],
+   [
+    "Agent",
+    "Thanks — group of 10, flexible dates noted. I've sent the full brief to our team so they can reply with options and pricing."
+   ]
+  ],
+  "report": [
+   "Qualified lead for ChauffeurNZ: date, group size and pickup captured",
+   "Interest: Private Mercedes-Benz chauffeur tours anywhere on the South Island",
+   "After-hours enquiry answered instantly",
+   "Daily report: enquiries, quotes requested, unanswered questions"
+  ],
+  "slug": "chauffeurnz"
+ },
+ {
+  "company": "Melbourne Premium Journey (MPJ Australia)",
+  "city": "Melbourne (Truganina, VIC)",
+  "country": "Australia",
+  "services": [
+   "Private Melbourne day tours: Great Ocean Road, Phillip Island, Yarra V",
+   "Multi-day journeys Melbourne-Adelaide, Tasmania, Sydney/Canberra, Red ",
+   "Melbourne Tullamarine and Avalon airport transfers",
+   "Corporate travel, weddings and coach/group transport"
+  ],
+  "headline": "No enquiry waits overnight at Melbourne Premium Journey (MPJ Australia)",
+  "intro": "Built around Melbourne Premium Journey (MPJ Australia)'s own services in Melbourne (Truganina, VIC). The sample chat below uses private melbourne day tours: great ocean road, phillip island, yarra v — the kind of enquiry that currently waits for a manual reply.",
+  "issue": "Site claims available 24 hours a day, but day tours are quoted individually after enquiry and email replies are only promised same day; multi-day trips require a deposit before itinerary design, with the amount confirmed on enquiry.",
+  "fix": "First reply in seconds, right questions for Melbourne Premium Journey (MPJ Australia)'s services, clean handover: your team only spends time on guests who are ready to book.",
+  "chat": [
+   [
+    "Customer",
+    "Hi, quick question about private melbourne day tours: great ocean road, phillip island, yarra v — how does booking work?"
+   ],
+   [
+    "Agent",
+    "Hi from Melbourne Premium Journey (MPJ Australia)! I can walk you through it. What date suits you, and how many travellers?"
+   ],
+   [
+    "Customer",
+    "3 travellers, sometime next week."
+   ],
+   [
+    "Agent",
+    "Lovely — 3 travellers next week. I've noted your details and our team will confirm the plan and price for you."
+   ]
+  ],
+  "report": [
+   "Qualified lead for Melbourne Premium Journey (MPJ Australia): date, group size and pickup captured",
+   "Interest: Private Melbourne day tours: Great Ocean Road, Phillip Island, Yarra V",
+   "After-hours enquiry answered instantly",
+   "Daily report: enquiries, quotes requested, unanswered questions"
+  ],
+  "slug": "melbourne-premium-journey-mpj-australia"
+ },
+ {
+  "company": "Caprice Cars",
+  "city": "Adelaide",
+  "country": "Australia",
+  "services": [
+   "Private Barossa Valley wine tours from Adelaide CBD",
+   "McLaren Vale and Adelaide Hills (Hahndorf) private wine/food tours",
+   "Luxury sedan tours up to 4 passengers, vans up to 7",
+   "Chauffeur hire and custom itinerary planning"
+  ],
+  "headline": "Instant first replies for Caprice Cars enquiries",
+  "intro": "This demo was built only for Caprice Cars in Adelaide. It shows an AI agent answering a real-style enquiry about private barossa valley wine tours from adelaide cbd in seconds, then handing your team a clean summary.",
+  "issue": "Complex layered pricing on one page: $550 mid-week special, from $680/day, $880 for a luxury van, plus $99/$150 optional itinerary-planning fees, 5-hour minimum, and lunch/tastings excluded with guests told to book cellar doors themselves for groups over two.",
+  "fix": "The agent replies instantly, asks date, group size, pickup/route and budget band for private barossa valley wine tours from adelaide cbd, and sends your team a qualified summary ready to quote or confirm.",
+  "chat": [
+   [
+    "Customer",
+    "Hi, we're interested in private barossa valley wine tours from adelaide cbd — can you help with dates and price?"
+   ],
+   [
+    "Agent",
+    "Welcome to Caprice Cars! Happy to help. What date are you thinking, and how many guests?"
+   ],
+   [
+    "Customer",
+    "Next month, 4 of us. Pickup from our hotel if possible."
+   ],
+   [
+    "Agent",
+    "Perfect — 4 guests, hotel pickup noted. I've passed your details to the Caprice Cars team to confirm availability and your exact quote."
+   ]
+  ],
+  "report": [
+   "Qualified lead for Caprice Cars: date, group size and pickup captured",
+   "Interest: Private Barossa Valley wine tours from Adelaide CBD",
+   "After-hours enquiry answered instantly",
+   "Daily report: enquiries, quotes requested, unanswered questions"
+  ],
+  "slug": "caprice-cars"
+ },
+ {
+  "company": "VibTour Singapore",
+  "city": "Singapore",
+  "country": "Singapore",
+  "services": [
+   "multi-day private tours",
+   "corporate leisure programmes",
+   "study tours",
+   "transport solutions and customised itineraries"
+  ],
+  "headline": "After-hours enquiries answered for VibTour Singapore",
+  "intro": "Prepared for VibTour Singapore (Singapore, Singapore) — not a generic demo. See how an agent qualifies a guest asking about multi-day private tours before your team replies personally.",
+  "issue": "Homepage directs multi-day private, corporate and customised enquiries to email the team to discuss needs and request portfolios/proposals, with no instant quote or instant WhatsApp qualification shown.",
+  "fix": "An AI agent answers 24/7, qualifies the enquiry (date, guests, route, occasion), explains next steps, and hands VibTour Singapore a ready brief instead of a raw form or inbox thread.",
+  "chat": [
+   [
+    "Customer",
+    "Hello, do you have availability for multi-day private tours this weekend?"
+   ],
+   [
+    "Agent",
+    "Hi from VibTour Singapore! I can check that for you. How many guests, and where should we pick you up?"
+   ],
+   [
+    "Customer",
+    "2 guests, staying in the city centre."
+   ],
+   [
+    "Agent",
+    "Got it — 2 guests, city-centre pickup. Your enquiry is with our team now; we'll confirm shortly, no need to wait for office hours."
+   ]
+  ],
+  "report": [
+   "Qualified lead for VibTour Singapore: date, group size and pickup captured",
+   "Interest: multi-day private tours",
+   "After-hours enquiry answered instantly",
+   "Daily report: enquiries, quotes requested, unanswered questions"
+  ],
+  "slug": "vibtour-singapore"
+ },
+ {
+  "company": "Bezro Luxe Drive",
+  "city": "Singapore",
+  "country": "Singapore",
+  "services": [
+   "Changi Airport transfers",
+   "corporate travel",
+   "hourly chauffeur",
+   "MICE and event transport"
+  ],
+  "headline": "Qualified Bezro Luxe Drive leads, handed to your team",
+  "intro": "A private demo for Bezro Luxe Drive: the agent handles the first conversation on changi airport transfers, collects the details you need, and escalates only ready-to-book guests.",
+  "issue": "Corporate and MICE clients must send an itinerary for an operations coordinator to manually review vehicle counts, buffers and billing before dispatch; no instant WhatsApp quote/qualification for programme enquiries is shown.",
+  "fix": "The agent collects everything needed for an accurate quote in one short chat, follows up politely if the guest goes quiet, and reports every lead to your team daily.",
+  "chat": [
+   [
+    "Customer",
+    "We're planning a trip and want a quote for changi airport transfers for a group."
+   ],
+   [
+    "Agent",
+    "Welcome to Bezro Luxe Drive. I can prepare that quote brief — what date, group size, and anything special you'd like included?"
+   ],
+   [
+    "Customer",
+    "About 10 people, next month, flexible on the exact day."
+   ],
+   [
+    "Agent",
+    "Thanks — group of 10, flexible dates noted. I've sent the full brief to our team so they can reply with options and pricing."
+   ]
+  ],
+  "report": [
+   "Qualified lead for Bezro Luxe Drive: date, group size and pickup captured",
+   "Interest: Changi Airport transfers",
+   "After-hours enquiry answered instantly",
+   "Daily report: enquiries, quotes requested, unanswered questions"
+  ],
+  "slug": "bezro-luxe-drive"
+ },
+ {
+  "company": "Forever Journeys Tours LLC",
+  "city": "Dubai",
+  "country": "United Arab Emirates",
+  "services": [
+   "UAE DMC ground handling across seven Emirates",
+   "hotels, transfers and visas",
+   "desert safaris, yachts and bespoke itineraries",
+   "MICE, FIT and group movements"
+  ],
+  "headline": "No enquiry waits overnight at Forever Journeys Tours LLC",
+  "intro": "Built around Forever Journeys Tours LLC's own services in Dubai. The sample chat below uses uae dmc ground handling across seven emirates — the kind of enquiry that currently waits for a manual reply.",
+  "issue": "Enquiries go through an agent/enquiry form or email brief, after which a Dubai coordinator manually prepares a costed day-by-day response; no instant quote or instant WhatsApp qualification is offered.",
+  "fix": "First reply in seconds, right questions for Forever Journeys Tours LLC's services, clean handover: your team only spends time on guests who are ready to book.",
+  "chat": [
+   [
+    "Customer",
+    "Hi, quick question about uae dmc ground handling across seven emirates — how does booking work?"
+   ],
+   [
+    "Agent",
+    "Hi from Forever Journeys Tours LLC! I can walk you through it. What date suits you, and how many travellers?"
+   ],
+   [
+    "Customer",
+    "3 travellers, sometime next week."
+   ],
+   [
+    "Agent",
+    "Lovely — 3 travellers next week. I've noted your details and our team will confirm the plan and price for you."
+   ]
+  ],
+  "report": [
+   "Qualified lead for Forever Journeys Tours LLC: date, group size and pickup captured",
+   "Interest: UAE DMC ground handling across seven Emirates",
+   "After-hours enquiry answered instantly",
+   "Daily report: enquiries, quotes requested, unanswered questions"
+  ],
+  "slug": "forever-journeys-tours-llc"
+ },
+ {
+  "company": "Go Sands Tours",
+  "city": "Dubai",
+  "country": "United Arab Emirates",
+  "services": [
+   "personalised private Dubai and Abu Dhabi city tours",
+   "Dubai and Abu Dhabi layover tours",
+   "desert safari tours",
+   "food and city walking tours"
+  ],
+  "headline": "Instant first replies for Go Sands Tours enquiries",
+  "intro": "This demo was built only for Go Sands Tours in Dubai. It shows an AI agent answering a real-style enquiry about personalised private dubai and abu dhabi city tours in seconds, then handing your team a clean summary.",
+  "issue": "Custom private tours are arranged by contacting the two named guides via WhatsApp or email to start planning, with no instant quote/availability flow shown for layover and custom itineraries.",
+  "fix": "The agent replies instantly, asks date, group size, pickup/route and budget band for personalised private dubai and abu dhabi city tours, and sends your team a qualified summary ready to quote or confirm.",
+  "chat": [
+   [
+    "Customer",
+    "Hi, we're interested in personalised private dubai and abu dhabi city tours — can you help with dates and price?"
+   ],
+   [
+    "Agent",
+    "Welcome to Go Sands Tours! Happy to help. What date are you thinking, and how many guests?"
+   ],
+   [
+    "Customer",
+    "Next month, 4 of us. Pickup from our hotel if possible."
+   ],
+   [
+    "Agent",
+    "Perfect — 4 guests, hotel pickup noted. I've passed your details to the Go Sands Tours team to confirm availability and your exact quote."
+   ]
+  ],
+  "report": [
+   "Qualified lead for Go Sands Tours: date, group size and pickup captured",
+   "Interest: personalised private Dubai and Abu Dhabi city tours",
+   "After-hours enquiry answered instantly",
+   "Daily report: enquiries, quotes requested, unanswered questions"
+  ],
+  "slug": "go-sands-tours"
+ },
+ {
+  "company": "GDtours",
+  "city": "Vancouver",
+  "country": "Canada",
+  "services": [
+   "Private chauffeur tours Vancouver/Whistler/Victoria",
+   "Banff/Jasper/Lake Louise Rockies journeys",
+   "Toronto & Niagara private day tours",
+   "Airport/cruise transfers and multi-day concierge itineraries"
+  ],
+  "headline": "After-hours enquiries answered for GDtours",
+  "intro": "Prepared for GDtours (Vancouver, Canada) — not a generic demo. See how an agent qualifies a guest asking about private chauffeur tours vancouver/whistler/victoria before your team replies personally.",
+  "issue": "Site promises concierge response within 24 hours and multi-day journeys are quoted per itinerary, with no WhatsApp/live chat visible for high-value international enquiries arriving outside Vancouver hours.",
+  "fix": "An AI agent answers 24/7, qualifies the enquiry (date, guests, route, occasion), explains next steps, and hands GDtours a ready brief instead of a raw form or inbox thread.",
+  "chat": [
+   [
+    "Customer",
+    "Hello, do you have availability for private chauffeur tours vancouver/whistler/victoria this weekend?"
+   ],
+   [
+    "Agent",
+    "Hi from GDtours! I can check that for you. How many guests, and where should we pick you up?"
+   ],
+   [
+    "Customer",
+    "2 guests, staying in the city centre."
+   ],
+   [
+    "Agent",
+    "Got it — 2 guests, city-centre pickup. Your enquiry is with our team now; we'll confirm shortly, no need to wait for office hours."
+   ]
+  ],
+  "report": [
+   "Qualified lead for GDtours: date, group size and pickup captured",
+   "Interest: Private chauffeur tours Vancouver/Whistler/Victoria",
+   "After-hours enquiry answered instantly",
+   "Daily report: enquiries, quotes requested, unanswered questions"
+  ],
+  "slug": "gdtours"
+ },
+ {
+  "company": "Canadian Craft Tours & Charters",
+  "city": "Richmond (Vancouver)",
+  "country": "Canada",
+  "services": [
+   "Private brewery/winery/city tours",
+   "Airport and group transfers",
+   "Mountain transfers to Whistler, Sun Peaks, Big White",
+   "Corporate/wedding/sports charters in BC, Alberta, Ontario"
+  ],
+  "headline": "Qualified Canadian Craft Tours & Charters leads, handed to your team",
+  "intro": "A private demo for Canadian Craft Tours & Charters: the agent handles the first conversation on private brewery/winery/city tours, collects the details you need, and escalates only ready-to-book guests.",
+  "issue": "Questions line is Monday-Friday 9am-5pm PT only and bookings start with a personalized free-quote request, so weekend/evening group enquiries wait for manual reply; no WhatsApp/chat visible.",
+  "fix": "The agent collects everything needed for an accurate quote in one short chat, follows up politely if the guest goes quiet, and reports every lead to your team daily.",
+  "chat": [
+   [
+    "Customer",
+    "We're planning a trip and want a quote for private brewery/winery/city tours for a group."
+   ],
+   [
+    "Agent",
+    "Welcome to Canadian Craft Tours & Charters. I can prepare that quote brief — what date, group size, and anything special you'd like included?"
+   ],
+   [
+    "Customer",
+    "About 10 people, next month, flexible on the exact day."
+   ],
+   [
+    "Agent",
+    "Thanks — group of 10, flexible dates noted. I've sent the full brief to our team so they can reply with options and pricing."
+   ]
+  ],
+  "report": [
+   "Qualified lead for Canadian Craft Tours & Charters: date, group size and pickup captured",
+   "Interest: Private brewery/winery/city tours",
+   "After-hours enquiry answered instantly",
+   "Daily report: enquiries, quotes requested, unanswered questions"
+  ],
+  "slug": "canadian-craft-tours-charters"
+ },
+ {
+  "company": "Welcome Anchorage Tours",
+  "city": "Anchorage",
+  "country": "USA",
+  "services": [
+   "Private custom Anchorage day tours from $1,347 up to 4",
+   "Seward-to-Anchorage post-cruise scenic transfer",
+   "Multi-day Anchorage-Seward/Denali/Fairbanks trips",
+   "Hotel/cruise pickup with luggage trailer"
+  ],
+  "headline": "No enquiry waits overnight at Welcome Anchorage Tours",
+  "intro": "Built around Welcome Anchorage Tours's own services in Anchorage. The sample chat below uses private custom anchorage day tours from $1,347 up to 4 — the kind of enquiry that currently waits for a manual reply.",
+  "issue": "Custom/private and multi-day trips require telling the team interests/dates/group by phone, email or text and final itinerary/price is built manually; no WhatsApp/live chat for international cruise guests.",
+  "fix": "First reply in seconds, right questions for Welcome Anchorage Tours's services, clean handover: your team only spends time on guests who are ready to book.",
+  "chat": [
+   [
+    "Customer",
+    "Hi, quick question about private custom anchorage day tours from $1,347 up to 4 — how does booking work?"
+   ],
+   [
+    "Agent",
+    "Hi from Welcome Anchorage Tours! I can walk you through it. What date suits you, and how many travellers?"
+   ],
+   [
+    "Customer",
+    "3 travellers, sometime next week."
+   ],
+   [
+    "Agent",
+    "Lovely — 3 travellers next week. I've noted your details and our team will confirm the plan and price for you."
+   ]
+  ],
+  "report": [
+   "Qualified lead for Welcome Anchorage Tours: date, group size and pickup captured",
+   "Interest: Private custom Anchorage day tours from $1,347 up to 4",
+   "After-hours enquiry answered instantly",
+   "Daily report: enquiries, quotes requested, unanswered questions"
+  ],
+  "slug": "welcome-anchorage-tours"
+ },
+ {
+  "company": "Best Hawaii Tours",
+  "city": "Honolulu",
+  "country": "USA",
+  "services": [
+   "Private Oahu island tours",
+   "Honolulu airport/hotel transfers",
+   "Group shuttles (sedans to large buses)",
+   "Pearl Harbor, snorkeling, luau and custom group experiences"
+  ],
+  "headline": "Instant first replies for Best Hawaii Tours enquiries",
+  "intro": "This demo was built only for Best Hawaii Tours in Honolulu. It shows an AI agent answering a real-style enquiry about private oahu island tours in seconds, then handing your team a clean summary.",
+  "issue": "Large fleet and diverse tour catalogue but contact is phone/email only on the page with no WhatsApp/live chat visible to qualify island, group size, pickup and date instantly.",
+  "fix": "The agent replies instantly, asks date, group size, pickup/route and budget band for private oahu island tours, and sends your team a qualified summary ready to quote or confirm.",
+  "chat": [
+   [
+    "Customer",
+    "Hi, we're interested in private oahu island tours — can you help with dates and price?"
+   ],
+   [
+    "Agent",
+    "Welcome to Best Hawaii Tours! Happy to help. What date are you thinking, and how many guests?"
+   ],
+   [
+    "Customer",
+    "Next month, 4 of us. Pickup from our hotel if possible."
+   ],
+   [
+    "Agent",
+    "Perfect — 4 guests, hotel pickup noted. I've passed your details to the Best Hawaii Tours team to confirm availability and your exact quote."
+   ]
+  ],
+  "report": [
+   "Qualified lead for Best Hawaii Tours: date, group size and pickup captured",
+   "Interest: Private Oahu island tours",
+   "After-hours enquiry answered instantly",
+   "Daily report: enquiries, quotes requested, unanswered questions"
+  ],
+  "slug": "best-hawaii-tours"
+ },
+ {
+  "company": "Aloha Private Tours",
+  "city": "Honolulu / Oahu",
+  "country": "USA",
+  "services": [
+   "Private custom Oahu island tours",
+   "Pearl Harbor/Arizona Memorial visits",
+   "North Shore, Dole Plantation and food tours",
+   "Hotel pickup private itineraries"
+  ],
+  "headline": "After-hours enquiries answered for Aloha Private Tours",
+  "intro": "Prepared for Aloha Private Tours (Honolulu / Oahu, USA) — not a generic demo. See how an agent qualifies a guest asking about private custom oahu island tours before your team replies personally.",
+  "issue": "Explicitly a one-person operation; a testimonial describes sorting a last-day Pearl Harbor booking over 'a few emails' with only foreign-phone WiFi, showing email-only qualification while Susie is guiding.",
+  "fix": "An AI agent answers 24/7, qualifies the enquiry (date, guests, route, occasion), explains next steps, and hands Aloha Private Tours a ready brief instead of a raw form or inbox thread.",
+  "chat": [
+   [
+    "Customer",
+    "Hello, do you have availability for private custom oahu island tours this weekend?"
+   ],
+   [
+    "Agent",
+    "Hi from Aloha Private Tours! I can check that for you. How many guests, and where should we pick you up?"
+   ],
+   [
+    "Customer",
+    "2 guests, staying in the city centre."
+   ],
+   [
+    "Agent",
+    "Got it — 2 guests, city-centre pickup. Your enquiry is with our team now; we'll confirm shortly, no need to wait for office hours."
+   ]
+  ],
+  "report": [
+   "Qualified lead for Aloha Private Tours: date, group size and pickup captured",
+   "Interest: Private custom Oahu island tours",
+   "After-hours enquiry answered instantly",
+   "Daily report: enquiries, quotes requested, unanswered questions"
+  ],
+  "slug": "aloha-private-tours"
+ },
+ {
+  "company": "TravelPro DMC",
+  "city": "Singapore",
+  "country": "Singapore",
+  "services": [
+   "B2B destination management",
+   "MICE programmes",
+   "Corporate groups",
+   "Customised Singapore itineraries"
+  ],
+  "headline": "Qualified TravelPro DMC leads, handed to your team",
+  "intro": "A private demo for TravelPro DMC: the agent handles the first conversation on b2b destination management, collects the details you need, and escalates only ready-to-book guests.",
+  "issue": "B2B quotes are handled within business hours and complex MICE requests take longer, so partner enquiries arriving after hours wait for a manual first reply.",
+  "fix": "The agent collects everything needed for an accurate quote in one short chat, follows up politely if the guest goes quiet, and reports every lead to your team daily.",
+  "chat": [
+   [
+    "Customer",
+    "We're planning a trip and want a quote for b2b destination management for a group."
+   ],
+   [
+    "Agent",
+    "Welcome to TravelPro DMC. I can prepare that quote brief — what date, group size, and anything special you'd like included?"
+   ],
+   [
+    "Customer",
+    "About 10 people, next month, flexible on the exact day."
+   ],
+   [
+    "Agent",
+    "Thanks — group of 10, flexible dates noted. I've sent the full brief to our team so they can reply with options and pricing."
+   ]
+  ],
+  "report": [
+   "Qualified lead for TravelPro DMC: date, group size and pickup captured",
+   "Interest: B2B destination management",
+   "After-hours enquiry answered instantly",
+   "Daily report: enquiries, quotes requested, unanswered questions"
+  ],
+  "slug": "travelpro-dmc"
+ },
+ {
+  "company": "Romancing Manhattan Tours",
+  "city": "New York",
+  "country": "USA",
+  "services": [
+   "Private Manhattan tours",
+   "Bespoke NYC itineraries",
+   "Romantic / special-occasion tours",
+   "Custom group tours"
+  ],
+  "headline": "No enquiry waits overnight at Romancing Manhattan Tours",
+  "intro": "Built around Romancing Manhattan Tours's own services in New York. The sample chat below uses private manhattan tours — the kind of enquiry that currently waits for a manual reply.",
+  "issue": "Replies within 2 hours are promised only 9am-7pm EST and the bespoke enquiry form is long, so evening enquiries wait and form drop-off loses ready guests.",
+  "fix": "First reply in seconds, right questions for Romancing Manhattan Tours's services, clean handover: your team only spends time on guests who are ready to book.",
+  "chat": [
+   [
+    "Customer",
+    "Hi, quick question about private manhattan tours — how does booking work?"
+   ],
+   [
+    "Agent",
+    "Hi from Romancing Manhattan Tours! I can walk you through it. What date suits you, and how many travellers?"
+   ],
+   [
+    "Customer",
+    "3 travellers, sometime next week."
+   ],
+   [
+    "Agent",
+    "Lovely — 3 travellers next week. I've noted your details and our team will confirm the plan and price for you."
+   ]
+  ],
+  "report": [
+   "Qualified lead for Romancing Manhattan Tours: date, group size and pickup captured",
+   "Interest: Private Manhattan tours",
+   "After-hours enquiry answered instantly",
+   "Daily report: enquiries, quotes requested, unanswered questions"
+  ],
+  "slug": "romancing-manhattan-tours"
+ },
+ {
+  "company": "Let's Go Tour Singapore",
+  "city": "Singapore",
+  "country": "Singapore",
+  "services": [
+   "4-hour or 8-hour Private Car Tour with guide, driver and vehicle (airp",
+   "2/3/4-hour Private Walking Tour through hidden streets, local markets ",
+   "2-hour or 4-hour Private Bicycle Tour with bicycle rental and guide",
+   "Customised private itineraries from 20+ themes (food, heritage, nature"
+  ],
+  "headline": "Instant first replies for Let's Go Tour Singapore enquiries",
+  "intro": "This demo was built only for Let's Go Tour Singapore in Singapore. It shows an AI agent answering a real-style enquiry about 4-hour or 8-hour private car tour with guide, driver and vehicle (airp in seconds, then handing your team a clean summary.",
+  "issue": "High-value private-tour enquiries wait up to 1 business day for a customised programme proposal, even though group pricing is already published (S$1,100 for 1-3 pax, S$1,300 for 4-5, S$1,500 for 6-8, S$1,700 for 9-10, S$1,900 for 11-12). A ready-to-book guest submitting the form outside office hours gets no instant qualification, price confirmation or itinerary draft.",
+  "fix": "The agent replies instantly, asks date, group size, pickup/route and budget band for 4-hour or 8-hour private car tour with guide, driver and vehicle (airp, and sends your team a qualified summary ready to quote or confirm.",
+  "chat": [
+   [
+    "Customer",
+    "Hi, we're interested in 4-hour or 8-hour private car tour with guide, driver and vehicle (airp — can you help with dates and price?"
+   ],
+   [
+    "Agent",
+    "Welcome to Let's Go Tour Singapore! Happy to help. What date are you thinking, and how many guests?"
+   ],
+   [
+    "Customer",
+    "Next month, 4 of us. Pickup from our hotel if possible."
+   ],
+   [
+    "Agent",
+    "Perfect — 4 guests, hotel pickup noted. I've passed your details to the Let's Go Tour Singapore team to confirm availability and your exact quote."
+   ]
+  ],
+  "report": [
+   "Qualified lead for Let's Go Tour Singapore: date, group size and pickup captured",
+   "Interest: 4-hour or 8-hour Private Car Tour with guide, driver and vehicle (airp",
+   "After-hours enquiry answered instantly",
+   "Daily report: enquiries, quotes requested, unanswered questions"
+  ],
+  "slug": "let-s-go-tour-singapore"
+ },
+ {
+  "company": "Alamri Tourism",
+  "city": "Dubai",
+  "country": "United Arab Emirates",
+  "services": [
+   "Full Day Old & New Dubai Tour, 8-10 hours, from $149 (Old Dubai souks ",
+   "Dubai Desert Safari & BBQ Dinner, about 6-7 hours, from $30 (4x4 dune ",
+   "Dubai Marina Yacht Charter, 2 hours or more, from $99; and Dhow Cruise",
+   "Private Abu Dhabi City Tour, 8-10 hours, from $149 (Sheikh Zayed Grand"
+  ],
+  "headline": "After-hours enquiries answered for Alamri Tourism",
+  "intro": "Prepared for Alamri Tourism (Dubai, United Arab Emirates) — not a generic demo. See how an agent qualifies a guest asking about full day old & new dubai tour, 8-10 hours, from $149 (old dubai souks  before your team replies personally.",
+  "issue": "Booking is fully manual quote-by-message: guests must send dates, group size and chosen experiences on WhatsApp or a form, then wait for the team to reply with an itinerary, timings and written price. There is no instant availability check, quote or confirmation, and packages are 'subject to availability, supplier confirmation and travel dates'.",
+  "fix": "An AI agent answers 24/7, qualifies the enquiry (date, guests, route, occasion), explains next steps, and hands Alamri Tourism a ready brief instead of a raw form or inbox thread.",
+  "chat": [
+   [
+    "Customer",
+    "Hello, do you have availability for full day old & new dubai tour, 8-10 hours, from $149 (old dubai souks  this weekend?"
+   ],
+   [
+    "Agent",
+    "Hi from Alamri Tourism! I can check that for you. How many guests, and where should we pick you up?"
+   ],
+   [
+    "Customer",
+    "2 guests, staying in the city centre."
+   ],
+   [
+    "Agent",
+    "Got it — 2 guests, city-centre pickup. Your enquiry is with our team now; we'll confirm shortly, no need to wait for office hours."
+   ]
+  ],
+  "report": [
+   "Qualified lead for Alamri Tourism: date, group size and pickup captured",
+   "Interest: Full Day Old & New Dubai Tour, 8-10 hours, from $149 (Old Dubai souks ",
+   "After-hours enquiry answered instantly",
+   "Daily report: enquiries, quotes requested, unanswered questions"
+  ],
+  "slug": "alamri-tourism"
+ },
+ {
+  "company": "Knight Tours",
+  "city": "Dubai",
+  "country": "United Arab Emirates",
+  "services": [
+   "Desert Safari Adventure (evening, about 6 hours, US$60/adult): red-dun",
+   "Morning Safari Adventure (4 hours, US$50/adult) and Overnight Desert S",
+   "Marina Dhow Cruise with Dinner and Canal Dhow Cruise with Dinner",
+   "Half-Day Dubai City Tour, Abu Dhabi City Tour, Sharjah & Ajman City To"
+  ],
+  "headline": "Qualified Knight Tours leads, handed to your team",
+  "intro": "A private demo for Knight Tours: the agent handles the first conversation on desert safari adventure (evening, about 6 hours, us$60/adult): red-dun, collects the details you need, and escalates only ready-to-book guests.",
+  "issue": "Office hours are 09:00-17:00 every day, booking is request-only with no online payment, and the high-value Private Desert Camp is 'price on request' — the guest must message and wait for a quote based on guest count, date and options. Enquiries arriving after 17:00 (when travellers plan the next day's safari) wait until morning, despite the site promising WhatsApp replies 'in minutes' during hours.",
+  "fix": "The agent collects everything needed for an accurate quote in one short chat, follows up politely if the guest goes quiet, and reports every lead to your team daily.",
+  "chat": [
+   [
+    "Customer",
+    "We're planning a trip and want a quote for desert safari adventure (evening, about 6 hours, us$60/adult): red-dun for a group."
+   ],
+   [
+    "Agent",
+    "Welcome to Knight Tours. I can prepare that quote brief — what date, group size, and anything special you'd like included?"
+   ],
+   [
+    "Customer",
+    "About 10 people, next month, flexible on the exact day."
+   ],
+   [
+    "Agent",
+    "Thanks — group of 10, flexible dates noted. I've sent the full brief to our team so they can reply with options and pricing."
+   ]
+  ],
+  "report": [
+   "Qualified lead for Knight Tours: date, group size and pickup captured",
+   "Interest: Desert Safari Adventure (evening, about 6 hours, US$60/adult): red-dun",
+   "After-hours enquiry answered instantly",
+   "Daily report: enquiries, quotes requested, unanswered questions"
+  ],
+  "slug": "knight-tours"
+ },
+ {
+  "company": "MW Tours",
+  "city": "Underwood, Queensland (Brisbane area)",
+  "country": "Australia",
+  "services": [
+   "Small Group Tours (maximum about 16 travellers) and fully inclusive Es",
+   "Japan tours: e.g. Japan Cherry Blossom & Garden (13-day escorted, Toky",
+   "South Korea & Japan Dreams (15-day: Seoul, Gongju, Jeonju, Suncheon, Y",
+   "Semi-Independent and Tailor-Made Tours (pre-arranged hotels, transport"
+  ],
+  "headline": "No enquiry waits overnight at MW Tours",
+  "intro": "Built around MW Tours's own services in Underwood, Queensland (Brisbane area). The sample chat below uses small group tours (maximum about 16 travellers) and fully inclusive es — the kind of enquiry that currently waits for a manual reply.",
+  "issue": "Support and booking help are limited to Monday-Friday 9am-5pm AEST, with booking pushed to a travel agent or phone call. Weekend and evening enquiries — when Australian travellers research Japan/Korea trips — get no instant answer on departures, inclusions, visa or pricing questions until the next business day.",
+  "fix": "First reply in seconds, right questions for MW Tours's services, clean handover: your team only spends time on guests who are ready to book.",
+  "chat": [
+   [
+    "Customer",
+    "Hi, quick question about small group tours (maximum about 16 travellers) and fully inclusive es — how does booking work?"
+   ],
+   [
+    "Agent",
+    "Hi from MW Tours! I can walk you through it. What date suits you, and how many travellers?"
+   ],
+   [
+    "Customer",
+    "3 travellers, sometime next week."
+   ],
+   [
+    "Agent",
+    "Lovely — 3 travellers next week. I've noted your details and our team will confirm the plan and price for you."
+   ]
+  ],
+  "report": [
+   "Qualified lead for MW Tours: date, group size and pickup captured",
+   "Interest: Small Group Tours (maximum about 16 travellers) and fully inclusive Es",
+   "After-hours enquiry answered instantly",
+   "Daily report: enquiries, quotes requested, unanswered questions"
+  ],
+  "slug": "mw-tours"
  }
 ]
